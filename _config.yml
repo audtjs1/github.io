@@ -3,5 +3,5 @@ description: "블로그 꾸미기 테스트 중"
 theme: jekyll-theme-cayman
 
 header_pages:
-- about.md
-- projects/index.md
+  - about.md
+  - projects/index.md
